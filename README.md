@@ -4,6 +4,13 @@ A Python-based QA automation framework demonstrating API and UI test automation,
 
 The project is built with **pytest, Playwright, Requests, Docker, and GitHub Actions**.
 
+## Test Report
+
+The latest Allure HTML report is generated automatically in CI/CD after running tests in Docker and published to GitHub Pages:
+
+👉 [Open Allure Report](https://vincned.github.io/qa_automation_portfolio/)
+
+
 ## Test Coverage
 
 ### API Testing
