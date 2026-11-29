@@ -8,7 +8,7 @@ The project is built with **pytest, Playwright, Requests, Docker, and GitHub Act
 
 The latest Allure HTML report is generated automatically in CI/CD after running tests in Docker and published to GitHub Pages:
 
-👉 [Open Allure Report](https://vincned.github.io/qa_automation_portfolio/)
+[Open Allure Report](https://vincned.github.io/qa_automation_portfolio/)
 
 
 ## Test Coverage
